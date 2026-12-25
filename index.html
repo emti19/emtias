@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Emtiasur Rahman</title>
+    <meta name="description" content="Emtiasur Rahman is a PhD student in Computer Science at The University of Alabama in Huntsville, working on cybersecurity, systems security and large language models." />
+    <meta property="og:title" content="Emtiasur Rahman" />
+    <meta property="og:description" content="PhD student in Computer Science at UAH: cybersecurity, systems security and large language models." />
+    <meta property="og:type" content="website" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <script>
+      // Set the theme before the page paints, so it never flashes.
+      try {
+        const saved = localStorage.getItem('theme')
+        const dark = saved ? saved === 'dark' : matchMedia('(prefers-color-scheme: light)').matches
+        document.documentElement.dataset.theme = dark ? 'dark' : 'light'
+      } catch {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

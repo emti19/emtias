@@ -1,0 +1,75 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/stix-two-text';
+@import '@fontsource-variable/public-sans';
+@import '@fontsource-variable/noto-serif-bengali';
+
+/* ---- Design tokens: change the site's colours and fonts here ---- */
+:root {
+  color-scheme: light;
+  --paper: #faf7ef;
+  --ink: #17191c;
+  --soft: #565c64;
+  --rule: #dcdfe3;
+  --link: #1b4f7a;
+}
+[data-theme='dark'] {
+  color-scheme: dark;
+  --paper: #132238;
+  --ink: #edf3fa;
+  --soft: #b1bfd1;
+  --rule: #2a405e;
+  --link: #91b7ed;
+}
+
+/* These become Tailwind classes: bg-paper, text-ink, border-rule, font-serif ... */
+@theme inline {
+  --color-paper: var(--paper);
+  --color-ink: var(--ink);
+  --color-soft: var(--soft);
+  --color-rule: var(--rule);
+  --color-link: var(--link);
+  --font-serif: 'STIX Two Text Variable', 'Noto Serif Bengali Variable', Georgia, serif;
+  --font-sans: 'Public Sans Variable', 'Noto Serif Bengali Variable', system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-padding-top: 5rem;
+  }
+  body {
+    @apply bg-paper text-ink font-sans leading-relaxed antialiased;
+  }
+  h1, h2, h3 {
+    @apply font-serif font-medium text-balance;
+  }
+  :focus-visible {
+    @apply outline-2 outline-offset-4 outline-link;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
+}
+
+@utility link {
+  @apply text-link underline decoration-1 underline-offset-4 decoration-link/35 hover:decoration-link;
+}
+
+/* ---- Text of an article (rendered from markdown) ---- */
+@layer components {
+  .article-body {
+    @apply font-serif text-lg leading-[1.7];
+    > * + * { @apply mt-5; }
+    h2 { @apply mt-14 text-2xl leading-snug; }
+    h3 { @apply mt-10 text-xl leading-snug; }
+    h4 { @apply mt-8 font-semibold; }
+    ul { @apply list-disc space-y-1 pl-6 marker:text-soft; }
+    a { @apply link; }
+    img { @apply my-10 h-auto max-w-full; }
+    pre { @apply overflow-x-auto border-y border-rule py-5 font-mono text-sm leading-6; }
+    :not(pre) > code { @apply font-mono text-[0.85em]; }
+    [id='references'] ~ p { @apply font-sans text-sm text-soft; }
+    [id='references'] ~ p + p { @apply mt-2; }
+  }
+}
