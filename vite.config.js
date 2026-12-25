@@ -2,7 +2,10 @@ import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
 
-export default defineConfig({
+export default defineConfig(({ command }) => ({
   plugins: [react(), tailwindcss()],
-  base: '/',
-})
+  base:
+    command === 'serve' || process.env.GITHUB_REPOSITORY === 'emti19/emti19.github.io'
+      ? '/'
+      : '/emtias/',
+}))
