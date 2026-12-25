@@ -72,17 +72,17 @@ function LinkIcon({ name }) {
 function Hero() {
   return (
     <section className="grid items-center gap-10 py-12 md:grid-cols-[minmax(0,1fr)_17rem] md:gap-14 md:py-20">
-      <div className="order-last md:order-first">
+      <div className="order-last text-center md:order-first md:text-left">
         <h1 className="text-5xl leading-none tracking-tight sm:text-6xl">{profile.name}</h1>
-        <p className="mt-6 max-w-[36ch] font-serif text-2xl leading-snug text-pretty">
+        <p className="mx-auto mt-6 max-w-[36ch] font-serif text-2xl leading-snug text-pretty md:mx-0">
           {profile.tagline}
         </p>
-        <div className="mt-6 max-w-[62ch] space-y-3 text-soft">
+        <div className="mx-auto mt-6 max-w-[62ch] space-y-3 text-soft md:mx-0">
           {profile.about.map((paragraph) => (
             <p key={paragraph}>{paragraph}</p>
           ))}
         </div>
-        <ul className="mt-8 flex flex-wrap gap-x-6 gap-y-3">
+        <ul className="mt-8 flex flex-wrap justify-center gap-x-6 gap-y-3 md:justify-start">
           <li>
             <a className="link inline-flex items-center gap-2 font-semibold" href={asset(profile.cv)}>
               <LinkIcon name="document" />
@@ -104,7 +104,7 @@ function Hero() {
         alt="The University of Alabama in Huntsville"
         width="960"
         height="1200"
-        className="w-44 md:w-full"
+        className="mx-auto w-44 md:mx-0 md:w-full"
       />
     </section>
   )
