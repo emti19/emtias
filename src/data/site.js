@@ -7,7 +7,7 @@
 export const profile = {
   name: 'Emtiasur Rahman',
   tagline:
-    'PhD student in Computer Science at The The University of Alabama in Huntsville, working on cybersecurity, systems security and large language models.',
+    'PhD student in Computer Science at The University of Alabama in Huntsville, working on cybersecurity, systems security and large language models.',
   about: [
     'I teach and do research in the Cybersecurity Lab at UAH, where I write Windows API modules in C and C++ for the BEAST framework.',
     'Before starting the PhD I spent about four years as a software engineer in Bangladesh, building university administration software and a national land record system.',
@@ -18,10 +18,14 @@ export const profile = {
 }
 
 export const links = [
-  { label: 'er0092@uah.edu', href: 'mailto:er0092@uah.edu' },
-  { label: 'Google Scholar', href: 'https://scholar.google.com/citations?hl=en&user=jqbkODgAAAAJ' },
-  { label: 'GitHub', href: 'https://github.com/emti19' },
-  { label: 'LinkedIn', href: 'https://linkedin.com/in/emtiasur-rahman' },
+  { label: 'er0092@uah.edu', href: 'mailto:er0092@uah.edu', icon: 'mail' },
+  {
+    label: 'Google Scholar',
+    href: 'https://scholar.google.com/citations?hl=en&user=jqbkODgAAAAJ',
+    icon: 'scholar',
+  },
+  { label: 'GitHub', href: 'https://github.com/emti19', icon: 'code' },
+  { label: 'LinkedIn', href: 'https://linkedin.com/in/emtiasur-rahman', icon: 'link' },
 ]
 
 export const contact = [

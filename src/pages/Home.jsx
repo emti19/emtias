@@ -17,6 +17,58 @@ import { articles, formatDate } from '../data/writing.js'
 
 const asset = (path) => import.meta.env.BASE_URL + path
 
+const linkIcons = {
+  document: (
+    <>
+      <path d="M6 3.75h7l5 5v11.5H6z" />
+      <path d="M13 3.75v5h5M9 13h6M9 16h6" />
+    </>
+  ),
+  mail: (
+    <>
+      <rect x="3.75" y="5.75" width="16.5" height="12.5" rx="1.5" />
+      <path d="m4.5 7 7.5 6 7.5-6" />
+    </>
+  ),
+  scholar: (
+    <>
+      <path d="m2.75 9 9.25-5 9.25 5-9.25 5-9.25-5Z" />
+      <path d="M6.5 11.5v4c3.5 2.5 7.5 2.5 11 0v-4M21.25 9v5" />
+    </>
+  ),
+  code: (
+    <>
+      <path d="m8 7-5 5 5 5m8-10 5 5-5 5m-2-12-4 14" />
+    </>
+  ),
+  link: (
+    <>
+      <path d="M10 13.5a4 4 0 0 0 5.66 0l3-3a4 4 0 0 0-5.66-5.66l-1.72 1.72" />
+      <path d="M14 10.5a4 4 0 0 0-5.66 0l-3 3A4 4 0 0 0 11 19.16l1.72-1.72" />
+    </>
+  ),
+}
+
+function LinkIcon({ name }) {
+  const icon = linkIcons[name]
+  if (!icon) throw new Error(`Unknown profile link icon: ${name}`)
+
+  return (
+    <svg
+      viewBox="0 0 24 24"
+      className="size-4 shrink-0"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.7"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      aria-hidden="true"
+    >
+      {icon}
+    </svg>
+  )
+}
+
 function Hero() {
   return (
     <section className="grid items-center gap-10 py-12 md:grid-cols-[minmax(0,1fr)_17rem] md:gap-14 md:py-20">
@@ -32,13 +84,15 @@ function Hero() {
         </div>
         <ul className="mt-8 flex flex-wrap gap-x-6 gap-y-3">
           <li>
-            <a className="link font-semibold" href={asset(profile.cv)}>
+            <a className="link inline-flex items-center gap-2 font-semibold" href={asset(profile.cv)}>
+              <LinkIcon name="document" />
               Curriculum vitae (PDF)
             </a>
           </li>
           {links.map((item) => (
             <li key={item.href}>
-              <a className="link" href={item.href}>
+              <a className="link inline-flex items-center gap-2" href={item.href}>
+                <LinkIcon name={item.icon} />
                 {item.label}
               </a>
             </li>
