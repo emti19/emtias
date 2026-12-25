@@ -14,7 +14,7 @@ export const profile = {
   ],
   location: 'Huntsville, Alabama, USA',
   photo: 'images/uah-hero-transparent.webp',
-  cv: 'Emtiasur-Rahman-CV.pdf',
+  cv: 'Emtiasur-Rahman-CV-Resume.pdf',
 }
 
 export const links = [

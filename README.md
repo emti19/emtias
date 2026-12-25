@@ -17,7 +17,7 @@ Open the address it prints. The page updates as you save files.
 | An article, or add one | a markdown file in `src/content/writing` |
 | Colours and fonts | the top of `src/index.css` |
 | Photo | replace `public/images/portrait.jpg` (4:5 portrait) |
-| CV | replace `public/Emtiasur-Rahman-CV.pdf` |
+| CV | replace `public/Emtiasur-Rahman-CV-Resume.pdf` |
 | Menu | `src/components/Header.jsx` |
 | Order of the sections | `src/pages/Home.jsx` |
 
