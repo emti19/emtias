@@ -7,7 +7,7 @@
 export const profile = {
   name: 'Emtiasur Rahman',
   tagline:
-    'PhD student in Computer Science at The University of Alabama in Huntsville, working on cybersecurity, systems security and large language models.',
+    'PhD student in Computer Science at The The University of Alabama in Huntsville, working on cybersecurity, systems security and large language models.',
   about: [
     'I teach and do research in the Cybersecurity Lab at UAH, where I write Windows API modules in C and C++ for the BEAST framework.',
     'Before starting the PhD I spent about four years as a software engineer in Bangladesh, building university administration software and a national land record system.',
@@ -33,7 +33,7 @@ export const contact = [
 export const research = [
   {
     title: 'BEAST framework',
-    place: 'Cybersecurity Lab, University of Alabama in Huntsville',
+    place: 'Cybersecurity Lab, The University of Alabama in Huntsville',
     period: 'Aug 2026 – present',
     points: [
       'I develop custom Windows API modules in C/C++ for BEAST, a DARPA-funded cybersecurity research initiative led by Dr. Bramwell Brizendine.',
@@ -57,7 +57,7 @@ export const publications = [
 export const education = [
   {
     title: 'PhD in Computer Science',
-    place: 'University of Alabama in Huntsville',
+    place: 'The University of Alabama in Huntsville',
     period: 'Aug 2026 – present',
     points: [
       'Focus: cybersecurity, systems security and large language models. Expected May 2030.',
@@ -75,7 +75,7 @@ export const education = [
 export const experience = [
   {
     title: 'Graduate Teaching Assistant and Lab Member',
-    place: 'Cybersecurity Lab, University of Alabama in Huntsville',
+    place: 'Cybersecurity Lab, The University of Alabama in Huntsville',
     period: 'Aug 2026 – present',
   },
   {

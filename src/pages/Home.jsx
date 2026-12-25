@@ -47,7 +47,7 @@ function Hero() {
       </div>
       <img
         src={asset(profile.photo)}
-        alt="University of Alabama in Huntsville"
+        alt="The University of Alabama in Huntsville"
         width="960"
         height="1200"
         className="w-44 md:w-full"
