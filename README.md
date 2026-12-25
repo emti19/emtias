@@ -43,6 +43,8 @@ directory to `dist`. `public/_redirects` makes direct links to articles work.
 
 ## Publish on GitHub Pages
 
-In the repository settings, set **Pages → Build and deployment → Source** to
-**GitHub Actions**. The workflow builds and deploys `dist` whenever you push to
-`main`. It also publishes a `404.html` fallback so direct article links work.
+For the root URL `https://emti19.github.io/`, the repository must be named
+`emti19.github.io`. Rename this repository or move the site to a repository
+with that name. Then set **Pages → Build and deployment → Source** to **GitHub
+Actions**. The workflow builds and deploys `dist` whenever you push to `main`.
+It also publishes a `404.html` fallback so direct article links work.
